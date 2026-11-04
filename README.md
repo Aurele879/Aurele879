@@ -21,8 +21,6 @@
 
 ### Here are the tools I use
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)
-
 #### Backend & Scripting
 <p align="center" >
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -45,5 +43,7 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/PL/pgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
 </p>
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)
 
 </div>
