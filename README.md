@@ -21,7 +21,7 @@
 
 ### Here are the tools I use
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)
 
 #### Backend & Scripting
 <p align="center" >
