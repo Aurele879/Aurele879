@@ -21,8 +21,7 @@
 
 ### Here are the tools I use
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aurele879&layout=compact&theme=dracula)
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Aurele879&theme=radical)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=dark)
 
 #### Backend & Scripting
 <p align="center" >
