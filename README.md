@@ -44,7 +44,4 @@
   <img src="https://img.shields.io/badge/PL/pgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
 </p>
 
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)](https://github-stats-extended.vercel.app/api/top-langs?username=Aurele879&langs_count=4&theme=bear)
-
 </div>
