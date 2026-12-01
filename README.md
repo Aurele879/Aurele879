@@ -43,5 +43,7 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/PL/pgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
 </p>
-
+<div align="center">
+  <img src="gifs/minigame.gif" alt="Space Invader Gif" width="100%" />
+</div>
 </div>
